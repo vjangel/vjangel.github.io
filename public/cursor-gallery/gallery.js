@@ -1285,8 +1285,11 @@
     if(follow.pull&&swivel){
       if(follow.down){
         const dx=pointer.x-follow.pull.x,dy=pointer.y-follow.pull.y;
+        const distance=Math.hypot(dx,dy);
         follow.pull.bend=18*Math.tanh((dx-dy)/106);
-        follow.pull.load=.12*Math.tanh(Math.hypot(dx,dy)/110);
+        follow.pull.load=.12*Math.tanh(distance/110);
+        // Full reach at 180 CSS pixels. Ignore natural mouse jitter near the click.
+        follow.pull.travel=Math.max(0,Math.min(1,(distance-4)/176));
       }
       const spring=follow.down?1:Math.cos(dt*.025)*Math.exp(-dt/115);
       angle+=follow.pull.bend*spring;
@@ -1311,7 +1314,12 @@
     // per-step delays and playback speed when the user releases the button.
     if(follow&&Number.isInteger(t.pressStep)&&t.pressStep<timing.frames&&
        (follow.down||follow.launch)){
-      const start=timing.durationsMs.slice(0,t.pressStep).reduce((sum,ms)=>sum+ms,0);
+      // Some scenes have a second pose at peak extension. Scrub by distance
+      // while held, then continue precisely from the last pose on release.
+      const step=Number.isInteger(t.dragStep)&&t.dragStep<timing.frames
+        ?t.pressStep+Math.round((t.dragStep-t.pressStep)*(follow.pull?.travel||0))
+        :t.pressStep;
+      const start=timing.durationsMs.slice(0,step).reduce((sum,ms)=>sum+ms,0);
       follow.offset=start-elapsed+1e-6;
       follow.launch=false;
     }

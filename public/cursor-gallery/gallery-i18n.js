@@ -324,6 +324,26 @@ thunder-hammer|Storm Hammer|雷云重锤|雷雲重錘
 sand-clock|Jade Hourglass|翡翠沙漏|翡翠沙漏
 tide-beacon|Tidal Lighthouse|潮汐灯塔|潮汐燈塔
 paper-fan|Plum Blossom Fan|梅枝折扇|梅枝摺扇
+sky-whale|Skywhale Regatta|云鲸帆船|雲鯨帆船
+moon-fishing|Moon Fishing|月牙垂钓|月牙垂釣
+book-dragon|Book Wyrm|书里有龙|書裡有龍
+crystal-snail|Galaxy Snail|银河蜗牛|銀河蝸牛
+island-crab|Coconut Crab Island|椰岛小蟹|椰島小蟹
+mirror-portal|Mirror Mischief|镜中黑猫|鏡中黑貓
+cloud-sheep|Rainbow Sheep|彩虹云羊|彩虹雲羊
+bulb-fish|Lightbulb Goldfish|灯泡金鱼|燈泡金魚
+ufo-cow|Orbital Pasture|飞碟牧场|飛碟牧場
+flower-gramophone|Butterfly Gramophone|蝶舞留声机|蝶舞留聲機
+pocket-ocean|Pocket Ocean|怀表藏海|懷錶藏海
+jelly-metro|Jelly Express|果冻列车|果凍列車
+star-tailor|Night Sky Tailor|星夜裁缝|星夜裁縫
+walking-castle|Candy Castle Strut|长腿糖果堡|長腿糖果堡
+teapot-sub|Teapot Submarine|茶壶潜艇|茶壺潛艇
+zipper-space|Unzip the Cosmos|拉开宇宙|拉開宇宙
+mushroom-home|Mushroom Cottage|蘑菇精灵屋|蘑菇精靈屋
+saturn-cafe|Saturn Café|土星咖啡馆|土星咖啡館
+rain-umbrella|Reverse Rain|雨滴倒流|雨滴倒流
+sock-rocket|Sock Launch|飞天花袜|飛天花襪
 abyssal-bell|Abyssal Bell|深海电伞|深海電傘
 asphalt-kickflip|Asphalt Kickflip|沥青滑板|瀝青滑板
 balloon-knot|Balloon Knot|拧结气球|擰結氣球
