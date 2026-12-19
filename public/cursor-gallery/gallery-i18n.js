@@ -148,7 +148,7 @@ comparisonPreview|{theme} · {role}|{theme} · {role}|{theme} · {role}|{theme} 
 skip|Skip to main content|跳到主要内容|跳到主要內容|본문으로 건너뛰기|メインコンテンツへ移動|Перейти к основному содержанию
 brandHome|Cursor Gallery home|光标展馆首页|游標展館首頁|커서 갤러리 홈|カーソルギャラリーのトップ|Главная страница галереи курсоров
 mainNav|Main navigation|主导航|主導覽|주 메뉴|メインナビゲーション|Главное меню
-searchPlaceholder|Search names or tags|搜索名称或标签|搜尋名稱或標籤|이름 또는 태그 검색|名前やタグで検索|Поиск по названию или метке
+searchPlaceholder|Search names or tags|搜索名称或标签|搜尋名稱或標籤|이름 또는 태그 검색|名前やタグで検索|Поиск тем
 searchThemes|Search themes|搜索主题|搜尋主題|테마 검색|テーマを検索|Поиск тем
 category|Theme category|主题分类|主題分類|테마 분류|テーマのカテゴリ|Категория темы
 categoryAll|All categories|全部分类|全部分類|모든 분류|すべてのカテゴリ|Все категории
@@ -181,7 +181,8 @@ playgroundTab|Try it|交互试用|互動試用|체험|試用|Пробная зо
 enterPlayground|Open try area|进入试用区|進入試用區|체험 공간 열기|試用エリアを開く|Открыть пробную зону
 backToStudio|Back to studio|返回工作室|返回工作室|스튜디오로 돌아가기|スタジオに戻る|Вернуться в студию
 trialAuto|Switch with each control|随控件自动切换|隨控制項自動切換|컨트롤에 따라 자동 전환|操作に合わせて自動で切り替える|Менять курсор по элементу
-trialOff|Web cursor trial ended|网页试用已结束|網頁試用已結束|웹 커서 체험이 끝났습니다|ウェブカーソルの試用を終了しました|Проба веб-курсора завершена
+trialOff|Preview only|仅预览|僅預覽|미리 보기 전용|プレビューのみ|Только просмотр
+lockedRole|Locked to {role}|已锁定「{role}」|已鎖定「{role}」|{role} 고정됨|「{role}」に固定中|Закреплено «{role}»
 siteTrialTitle|Gallery-wide trial|全站试用中|全站試用中|갤러리 전체에서 체험 중|ギャラリー全体で試用中|Проба во всей галерее
 siteTrialPreview|Animation preview active|动画预览中|動畫預覽中|애니메이션 미리 보기|アニメーションのプレビュー中|Предпросмотр анимации
 siteTrialAuto|Automatic roles|自动切换|自動切換|자동 전환|自動切り替え|Автоподбор ролей
@@ -273,6 +274,76 @@ neon-flux|Neon Flux|霓虹脉冲|霓虹脈衝|네온 플럭스|ネオンフラ�
 prism-fold-hd|Prism Fold|棱镜折纸|稜鏡摺紙|프리즘 종이접기|プリズム折り紙|Призматическое оригами
 `);
   for (const [id, names] of readRows(`
+felt-panda|Felt Red Panda|毛毡小熊猫|毛氈小熊貓
+origami-fox|Origami Fox|折纸赤狐|摺紙赤狐
+porcelain-rabbit|Glazed Porcelain Rabbit|瓷釉小兔|瓷釉小兔
+wood-hedgehog|Woodcut Hedgehog|木雕刺猬|木雕刺蝟
+jelly-axolotl|Jelly Axolotl|果冻六角恐龙|果凍六角恐龍
+tin-penguin|Windup Penguin|发条企鹅|發條企鵝
+glass-turtle|Stained Glass Sea Turtle|彩窗海龟|彩窗海龜
+lucky-calico|Calico Lucky Cat|陶偶招财猫|陶偶招財貓
+knit-bee|Knitted Bumblebee|针织绒蜂|針織絨蜂
+mochi-chinchilla|Mochi Chinchilla|麻薯龙猫|麻糬龍貓
+arcade-flipper|Neon Pinball|霓虹弹珠台|霓虹彈珠台
+claw-machine|Star Catcher|摘星机械爪|摘星機械爪
+instant-camera|Rainbow Instant Camera|彩虹拍立得|彩虹拍立得
+comet-rocket|Comet Rocket|彗尾火箭|彗尾火箭
+prism-brew|Prism Potion|棱晶魔药|稜晶魔藥
+storm-kite|Wind Chaser|逐风纸鸢|逐風紙鳶
+citrus-splash|Citrus Splash|鲜橙浪花|鮮橙浪花
+vinyl-swing|Vinyl Swing|黑胶摇摆|黑膠搖擺
+garden-sprout|Sunflower Garden|向阳花园|向陽花園
+saber-forge|Sparks at the Forge|星火铸剑|星火鑄劍
+toast-launch|Toast Launcher|吐司弹射|吐司彈射
+soda-pop|Orange Fizz|橙汽开瓶|橙汽開瓶
+sushi-lift|Porcelain Sushi|青花寿司|青花壽司
+latte-heart|Latte Heart|爱心拿铁|愛心拿鐵
+honey-pour|Amber Honey|琥珀蜂蜜|琥珀蜂蜜
+berry-shortcake|Berry Shortcake|草莓切片|草莓切片
+ramen-pull|Midnight Ramen|深夜拉面|深夜拉麵
+cream-whisk|Whipped Cream|奶油旋舞|奶油旋舞
+popcorn-rush|Popcorn Shower|爆米花雨|爆米花雨
+tea-whisk|Matcha Swirl|竹筅点茶|竹筅點茶
+slam-dunk|Slam Dunk|灌篮瞬间|灌籃瞬間
+bowling-strike|Bowling Strike|全中保龄|全中保齡
+spring-punch|Spring Punch|弹簧拳套|彈簧拳套
+pingpong-smash|Ping Pong Smash|乒乓扣杀|乒乓扣殺
+yo-yo-spin|Yo-Yo Spin|回旋悠悠球|迴旋悠悠球
+gacha-twist|Capsule Twist|彩蛋扭扭机|彩蛋扭扭機
+drum-beat|Snare Roll|爵士鼓点|爵士鼓點
+camp-bow|Woodland Archer|林间弓手|林間弓手
+swing-accordion|Mint Accordion|薄荷手风琴|薄荷手風琴
+circus-cannon|Confetti Cannon|星屑礼炮|星屑禮炮
+pearl-tide|Pearl Tide|贝壳含珠|貝殼含珠
+wizard-hat|Starlit Hat|星月魔帽|星月魔帽
+treasure-lock|Treasure Chest|金币宝箱|金幣寶箱
+stargazer|Brass Stargazer|黄铜观星镜|黃銅觀星鏡
+lotus-glow|Lotus Dew|荷尖凝露|荷尖凝露
+phoenix-feather|Phoenix Plume|丹凤流焰|丹鳳流焰
+thunder-hammer|Storm Hammer|雷云重锤|雷雲重錘
+sand-clock|Jade Hourglass|翡翠沙漏|翡翠沙漏
+tide-beacon|Tidal Lighthouse|潮汐灯塔|潮汐燈塔
+paper-fan|Plum Blossom Fan|梅枝折扇|梅枝摺扇
+sky-whale|Skywhale Regatta|云鲸帆船|雲鯨帆船
+moon-fishing|Moon Fishing|月牙垂钓|月牙垂釣
+book-dragon|Book Wyrm|书里有龙|書裡有龍
+crystal-snail|Galaxy Snail|银河蜗牛|銀河蝸牛
+island-crab|Coconut Crab Island|椰岛小蟹|椰島小蟹
+mirror-portal|Mirror Mischief|镜中黑猫|鏡中黑貓
+cloud-sheep|Rainbow Sheep|彩虹云羊|彩虹雲羊
+bulb-fish|Lightbulb Goldfish|灯泡金鱼|燈泡金魚
+ufo-cow|Orbital Pasture|飞碟牧场|飛碟牧場
+flower-gramophone|Butterfly Gramophone|蝶舞留声机|蝶舞留聲機
+pocket-ocean|Pocket Ocean|怀表藏海|懷錶藏海
+jelly-metro|Jelly Express|果冻列车|果凍列車
+star-tailor|Night Sky Tailor|星夜裁缝|星夜裁縫
+walking-castle|Candy Castle Strut|长腿糖果堡|長腿糖果堡
+teapot-sub|Teapot Submarine|茶壶潜艇|茶壺潛艇
+zipper-space|Unzip the Cosmos|拉开宇宙|拉開宇宙
+mushroom-home|Mushroom Cottage|蘑菇精灵屋|蘑菇精靈屋
+saturn-cafe|Saturn Café|土星咖啡馆|土星咖啡館
+rain-umbrella|Reverse Rain|雨滴倒流|雨滴倒流
+sock-rocket|Sock Launch|飞天花袜|飛天花襪
 abyssal-bell|Abyssal Bell|深海电伞|深海電傘
 asphalt-kickflip|Asphalt Kickflip|沥青滑板|瀝青滑板
 balloon-knot|Balloon Knot|拧结气球|擰結氣球
@@ -385,6 +456,7 @@ weather|Weather|天气|天氣|날씨|天気|Погода
 geology|Geology|地质|地質|지질|地質|Геология
 games|Games|游戏|遊戲|게임|ゲーム|Игры
 sports|Sports|运动|運動|스포츠|スポーツ|Спорт
+music|Music|音乐|音樂|음악|音楽|Музыка
 tools|Tools|工具|工具|도구|道具|Инструменты
 transport|Transport|交通|交通|교통|交通|Транспорт
 craft|Craft|工艺|工藝|공예|工芸|Ремёсла
