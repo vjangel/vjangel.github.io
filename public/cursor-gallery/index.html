@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-appearance="auto">
+<html lang="zh-CN" data-appearance="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,13 +33,18 @@
   <header class="site-header">
     <div class="site-header-inner shell">
       <a class="brand" href="./index.html" data-i18n-aria-label="brandHome">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 3l14 11-7 1.2-3.5 6L5 3Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="m12 15 3 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></span>
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="brandSpectrum" x1="0" y1="1" x2=".9" y2="0"><stop stop-color="#53edff"/><stop offset=".52" stop-color="#9271ff"/><stop offset="1" stop-color="#ff98eb"/></linearGradient></defs>
+          <path fill="url(#brandSpectrum)" d="M3 4a1.3 1.3 0 0 1 2-1l29 19q2 1.6-.7 2L23 25l5.5 9a1 1 0 0 1-.35 1.35l-4 2.35a1 1 0 0 1-1.35-.4L17 27l-6.8 8q-1.7 1.6-2-1Z"/>
+          <path fill="#fff" opacity=".68" d="M4 4 23 25l-6 2Z"/>
+          <path fill="currentColor" d="M30 1c1.2 6 2.1 7 8 8-5.9 1-6.8 2-8 8-1-6-2-7-8-8 6-1 7-2 8-8Z"/>
+        </svg>
         <strong data-i18n="brand">光标展馆</strong>
       </a>
       <nav class="site-nav" data-i18n-aria-label="mainNav">
-        <a href="./index.html" data-route="home" data-i18n="navHome">首页</a>
-        <a href="./index.html?view=collection" data-route="collection" data-i18n="navCollection">收藏馆</a>
-        <a href="./index.html?view=guide" data-route="guide" data-i18n="navAbout">安装指南</a>
+        <a href="./index.html" data-route="home" data-i18n-aria-label="navHome" data-i18n-title="navHome"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2h-5v-7h-4v7H5a2 2 0 0 1-2-2Z"/></svg><span data-i18n="navHome">首页</span></a>
+        <a href="./index.html?view=collection" data-route="collection" data-i18n-aria-label="navCollection" data-i18n-title="navCollection"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="navCollection">馆藏</span></a>
+        <a href="./index.html?view=guide" data-route="guide" data-i18n-aria-label="navAbout" data-i18n-title="navAbout"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4v15q6-.8 10 1 4-1.8 10-1V4c-3 0-7 0-10 2v14"/></svg><span data-i18n="navAbout">安装指南</span></a>
       </nav>
       <div class="site-settings">
         <a class="veijay-back" href="/" data-site-back aria-label="返回 VeiJay" title="返回 VeiJay"><span aria-hidden="true">←</span></a>
@@ -65,34 +70,92 @@
   <main class="shell" id="mainContent" tabindex="-1">
     <section id="homeStage" class="home-stage" data-view-panel="home" aria-labelledby="heroTitle">
       <h1 id="heroTitle" class="sr-only" data-i18n="heroTitle">会动的光标</h1>
-      <div id="homeAtmosphere" class="home-atmosphere" aria-hidden="true"><div class="stage-aurora"></div></div>
+      <div id="homeAtmosphere" class="home-atmosphere" aria-hidden="true">
+        <div class="stage-aurora"></div>
+        <svg class="star-field" viewBox="0 0 1600 950" preserveAspectRatio="xMidYMid slice"></svg>
+        <svg class="stage-waves" viewBox="0 0 1600 520" preserveAspectRatio="none" fill="none">
+          <defs><linearGradient id="horizon">
+            <stop stop-color="var(--sky-cool)"/><stop offset=".23" stop-color="var(--sky-main)" stop-opacity=".24"/>
+            <stop offset=".58" stop-color="var(--sky-main)"/><stop offset=".85" stop-color="var(--sky-warm)"/><stop offset="1" stop-color="var(--sky-cool)"/>
+          </linearGradient></defs>
+          <g stroke="url(#horizon)"></g>
+        </svg>
+      </div>
+      <div class="stage-information">
+        <div class="stage-caption">
+          <div class="stage-caption-top">
+            <svg viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10h8l5-8 7 16 5-8h11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/></svg>
+            <span id="homeFeaturedEnglish" lang="en" hidden></span><span id="homeFeaturedGroup"></span>
+          </div>
+          <a class="stage-name" id="homeFeatured" href="./index.html?view=collection" aria-describedby="homeFeaturedName" data-i18n-aria-label="homeDetails" data-i18n-title="homeDetails">
+            <strong id="homeFeaturedName"></strong>
+            <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.2"/></svg>
+          </a>
+          <div id="homeTags" class="tag-list" role="group" data-i18n-aria-label="themeTags" hidden></div>
+        </div>
+        <div class="stage-actions">
+          <a id="homeOpenTrial" class="stage-try stage-open-trial" aria-describedby="homeFeaturedName homeRoleName" hidden><span data-i18n="enterPlayground">进入试用区</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button id="homeTry" class="stage-try" type="button" aria-pressed="false" data-cursor="Hand" data-i18n-aria-label="homeTry" data-i18n-title="homeTry">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 14 11-7 1-3.5 6L5 3Z"/><path d="m12 15 3 5"/></svg><span data-i18n="homeTry">全站试用</span>
+          </button>
+          <button id="homeFavorite" class="stage-icon" type="button" aria-pressed="false" data-i18n-aria-label="favorite" data-i18n-title="favorite">
+            <svg class="favorite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></svg>
+          </button>
+        </div>
+      </div>
       <div id="homeGesture" class="stage-viewport" data-cursor="Arrow" tabindex="0" role="region" data-i18n-aria-label="homeGesture">
-        <svg class="stage-guides" viewBox="0 0 840 640" fill="none" aria-hidden="true">
-          <path class="stage-guide-rule" d="M420 38v564M104 320h632M188 88l464 464M652 88 188 552"/>
-          <circle cx="420" cy="320" r="223"/><circle cx="420" cy="320" r="174"/><circle cx="420" cy="320" r="112"/>
-          <path class="stage-guide-rule" d="M123 135v-31h31m532 0h31v31m0 370v31h-31m-532 0h-31v-31"/>
-          <path class="stage-guide-accent" d="M420 88v18m0 428v18M188 320h18m428 0h18"/>
+        <svg class="stage-orbit" viewBox="-400 -310 800 620" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="orbitSpectrum" x1="0" y1=".18" x2="1" y2=".82">
+              <stop stop-color="var(--sky-cool)"/><stop offset=".5" stop-color="var(--sky-main)"/><stop offset="1" stop-color="var(--sky-warm)"/>
+            </linearGradient>
+            <linearGradient id="orbitLight" x2=".86" y2=".5">
+              <stop stop-color="var(--sky-cool)" stop-opacity=".2"/><stop offset=".18" stop-color="var(--sky-cool)"/>
+              <stop offset=".44" stop-color="#fbfaff"/><stop offset=".72" stop-color="var(--sky-main)" stop-opacity=".26"/><stop offset="1" stop-color="var(--sky-warm)"/>
+            </linearGradient>
+            <radialGradient id="corona"><stop stop-color="var(--sky-main)" stop-opacity=".4"/><stop offset=".62" stop-color="var(--sky-main)" stop-opacity=".1"/><stop offset=".78" stop-color="var(--sky-main)" stop-opacity=".3"/><stop offset="1" stop-color="var(--sky-main)" stop-opacity="0"/></radialGradient>
+            <path id="glint" d="M0-20C1-3 2-1 18 0 2 1 1 2 0 20-1 2-2 1-18 0-2-1-1-3 0-20Z" fill="currentColor"/>
+          </defs>
+          <circle r="268" fill="url(#corona)"/>
+          <g stroke="url(#orbitSpectrum)">
+            <circle r="270" stroke-dasharray="1 10" stroke-width="3" opacity=".44"/>
+            <circle r="248" opacity=".34"/>
+            <circle r="215" stroke-width="2" opacity=".7"/>
+            <circle r="209" stroke-width=".7" opacity=".5"/>
+            <circle r="178" stroke-dasharray="1.5 8" opacity=".6"/>
+            <g transform="rotate(-24)">
+              <ellipse rx="389" ry="111" opacity=".46"/>
+              <ellipse rx="345" ry="112" opacity=".75" stroke-width="2"/>
+              <ellipse rx="333" ry="106" opacity=".38"/>
+              <ellipse rx="308" ry="89" opacity=".28"/>
+            </g>
+          </g>
+          <g stroke="url(#orbitLight)" stroke-width="2" stroke-linecap="round" class="orbit-rim">
+            <circle r="215" stroke-dasharray="254 150 76 118 357 475" transform="rotate(-88)"/>
+            <ellipse transform="rotate(-24)" rx="345" ry="112" stroke-dasharray="118 444 320 445 300"/>
+          </g>
+          <g class="orbit-stars">
+            <circle cx="215" r="4" fill="var(--sky-warm)"/><circle cx="-215" r="3" fill="var(--sky-cool)"/>
+            <circle cy="-248" r="3" fill="var(--sky-main)"/><circle cy="248" r="3" fill="var(--sky-main)"/>
+          </g>
+          <g class="orbit-glints">
+            <use href="#glint" transform="translate(-151 -153) scale(1.2)"/><use href="#glint" transform="translate(180 117) scale(.75)"/>
+            <use href="#glint" transform="translate(-315 140) scale(.64)"/><use href="#glint" transform="translate(315 -140)"/>
+          </g>
         </svg>
         <canvas id="homeCanvas" width="384" height="384" aria-hidden="true"></canvas>
       </div>
       <div class="stage-controls">
-        <div class="stage-information">
-          <div class="stage-caption">
-            <div class="stage-caption-top"><span class="stage-signal" aria-hidden="true"></span><span id="homeIndex"></span><span id="homeFeaturedGroup"></span></div>
-            <div class="stage-name">
-              <strong id="homeFeaturedName"></strong>
-              <a class="stage-icon stage-details" id="homeFeatured" href="./index.html?view=collection" aria-describedby="homeFeaturedName" data-i18n-aria-label="homeDetails" data-i18n-title="homeDetails">
-                <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h6v6m0-6-8 8M9 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3"/></svg>
-              </a>
-            </div>
-            <small class="theme-english stage-english" id="homeFeaturedEnglish" lang="en" hidden></small>
-            <div class="stage-role-name" id="homeRoleName"></div>
+        <div class="stage-toolbar">
+          <div class="stage-counter">
+            <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+            <span data-i18n="homeThemes">光标主题</span><span id="homeIndex"></span>
+          </div>
+          <div class="stage-role-picker">
+            <div id="homeRoleOptions" class="stage-roles segment-group" role="group" data-i18n-aria-label="homeRoles"></div>
+            <span id="homeRoleName"></span>
           </div>
           <div class="stage-tools">
-            <a id="homeOpenTrial" class="stage-try stage-open-trial" aria-describedby="homeFeaturedName homeRoleName" hidden><span data-i18n="enterPlayground">进入试用区</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
-            <button id="homeTry" class="stage-try" type="button" aria-pressed="false" data-cursor="Hand" data-i18n-aria-label="homeTry" data-i18n-title="homeTry">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 14 11-7 1-3.5 6L5 3Z"/><path d="m12 15 3 5"/></svg><span data-i18n="homeTry">全站试用</span>
-            </button>
             <button id="homePause" class="stage-icon" type="button" aria-pressed="false" data-i18n-aria-label="homePause" data-i18n-title="homePause">
               <svg class="stage-pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg>
               <svg class="stage-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg>
@@ -108,7 +171,6 @@
             </label>
           </div>
         </div>
-        <div id="homeRoleOptions" class="stage-roles" role="group" data-i18n-aria-label="homeRoles"></div>
         <div class="stage-strip">
           <button id="homePrevious" class="stage-icon stage-step" type="button" aria-controls="homeCards" data-i18n-aria-label="homePrevious" data-i18n-title="homePrevious"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
           <div id="homeCards" class="stage-thumbnails" role="group" data-i18n-aria-label="homeThemes"></div>
@@ -138,18 +200,19 @@
           <option value="objects" data-i18n="categoryObjects">物件主题</option>
           <option value="classic" data-i18n="categoryClassic">经典方案</option>
         </select>
-        <button id="favoriteFilter" class="button favorite-filter" type="button" aria-pressed="false" data-i18n-aria-label="favoritesOnly"><svg class="control-icon favorite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></svg><span data-i18n="favorite">收藏</span></button>
-      </div>
-      <div class="tag-filters" id="tagFilters" role="group" data-i18n-aria-label="tagFilters" hidden>
-        <div class="control-field">
-          <label for="styleFilter" data-i18n="styleFilter">风格</label>
-          <select id="styleFilter"><option value="" data-i18n="allStyles">全部风格</option></select>
+        <div id="categorySegments" class="segment-group" role="group" data-i18n-aria-label="category" hidden></div>
+        <div class="tag-filters" id="tagFilters" role="group" data-i18n-aria-label="tagFilters" hidden>
+          <div class="control-field">
+            <label class="sr-only" for="styleFilter" data-i18n="styleFilter">风格</label>
+            <select id="styleFilter"><option value="" data-i18n="allStyles">全部风格</option></select>
+          </div>
+          <div class="control-field">
+            <label class="sr-only" for="subjectFilter" data-i18n="subjectFilter">题材</label>
+            <select id="subjectFilter"><option value="" data-i18n="allSubjects">全部题材</option></select>
+          </div>
+          <button id="clearTagFilters" class="icon-button" type="button" data-i18n-aria-label="clearTags" data-i18n-title="clearTags" hidden><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></svg></button>
         </div>
-        <div class="control-field">
-          <label for="subjectFilter" data-i18n="subjectFilter">题材</label>
-          <select id="subjectFilter"><option value="" data-i18n="allSubjects">全部题材</option></select>
-        </div>
-        <button id="clearTagFilters" class="subtle-button" type="button" data-i18n="clearTags" hidden>清除标签</button>
+        <button id="favoriteFilter" class="icon-button favorite-filter" type="button" aria-pressed="false" data-i18n-aria-label="favoritesOnly" data-i18n-title="favoritesOnly"><svg class="control-icon favorite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></svg></button>
       </div>
       <nav id="themeList" class="theme-list" data-i18n-aria-label="chooseTheme"></nav>
       <nav id="pagination" class="pagination" data-i18n-aria-label="paginationLabel" hidden>
@@ -175,9 +238,9 @@
         <div class="theme-actions">
           <button id="tryTheme" class="button button-primary theme-try" type="button" aria-controls="playgroundPanel"><span data-i18n="enterPlayground">进入试用区</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></button>
           <button id="favoriteTheme" class="icon-button" type="button" aria-pressed="false" data-i18n-aria-label="favorite" data-i18n-title="favorite"><svg class="control-icon favorite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></svg></button>
-          <button id="compareToggle" class="button" type="button" aria-pressed="false" aria-controls="comparePanel"><span data-i18n="compareTheme">对比主题</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></svg></button>
+          <button id="compareToggle" class="icon-button" type="button" aria-pressed="false" aria-controls="comparePanel" data-i18n-aria-label="compareTheme" data-i18n-title="compareTheme"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M9 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M15 5h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4"/></svg></button>
           <a id="downloadTheme" class="button" download hidden><span data-i18n="packageDownload">下载主题 ZIP</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a>
-          <a id="installTheme" class="theme-install-link" hidden><span data-i18n="installTheme">安装这套主题</span><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></a>
+          <a id="installTheme" class="icon-button" data-i18n-aria-label="installTheme" data-i18n-title="installTheme" hidden><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4v15q6-.8 10 1 4-1.8 10-1V4c-3 0-7 0-10 2v14"/></svg></a>
         </div>
       </header>
 
@@ -196,7 +259,7 @@
           </span>
           <span class="figure-caption">
             <span><small id="heroThemeLabel" data-i18n="heroThemeLabel">当前主题</small><strong id="heroTheme"></strong></span>
-            <span class="figure-action" aria-hidden="true">↓</span>
+            <span class="figure-action" aria-hidden="true"><svg class="control-icon" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span>
           </span>
         </button>
         <div class="lab-samples">
@@ -228,6 +291,11 @@
           <div class="control-field"><label for="speed" data-i18n="playbackSpeed">播放速度</label><select id="speed"><option value="0.5">0.5×</option><option value="1" selected data-i18n="nativeSpeed">1× 原速</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div>
           <label class="switch-control"><input id="showHotspot" type="checkbox"><span class="switch-track" aria-hidden="true"></span><span data-i18n="showHotspot">显示点击位置</span></label>
         </div>
+        <section class="pointer-bar" aria-label="网页光标设置" data-i18n-aria-label="pointerControls">
+          <label class="switch-control pointer-switch"><input id="liveCursor" type="checkbox"><span class="switch-track" aria-hidden="true"></span><span data-i18n="liveCursor">全站试用光标</span></label>
+          <div class="control-field"><label for="cursorSize" data-i18n="cursorSize">指针大小</label><select id="cursorSize"><option value="24">24 px</option><option value="32" selected>32 px</option><option value="48">48 px</option><option value="64">64 px</option></select></div>
+          <label class="switch-control"><input id="autoRole" type="checkbox" checked><span class="switch-track" aria-hidden="true"></span><span data-i18n="autoRole">自动状态</span></label>
+        </section>
         <div class="playback-controls">
           <div class="transport">
             <button id="stepBack" class="icon-button" type="button" aria-label="上一帧" data-i18n-aria-label="previousFrame" title="上一帧" data-i18n-title="previousFrame"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5v10m9-10-6 5 6 5Z"/></svg></button>
@@ -242,14 +310,8 @@
         </div>
       </section>
 
-      <section class="pointer-bar" aria-label="网页光标设置" data-i18n-aria-label="pointerControls">
-        <label class="switch-control pointer-switch"><input id="liveCursor" type="checkbox"><span class="switch-track" aria-hidden="true"></span><span data-i18n="liveCursor">全站试用光标</span></label>
-        <div class="inline-field"><label for="cursorSize" data-i18n="cursorSize">指针大小</label><select id="cursorSize"><option value="24">24 px</option><option value="32" selected>32 px</option><option value="48">48 px</option><option value="64">64 px</option></select></div>
-        <label class="switch-control"><input id="autoRole" type="checkbox" checked><span class="switch-track" aria-hidden="true"></span><span data-i18n="autoRole">自动状态</span></label>
-      </section>
-
       <div class="view-nav">
-        <div class="view-tabs" role="tablist" aria-label="工作区视图" data-i18n-aria-label="studioViews">
+        <div class="view-tabs segment-group" role="tablist" aria-label="工作区视图" data-i18n-aria-label="studioViews">
           <button id="tabLibrary" class="selected" type="button" role="tab" aria-selected="true" aria-controls="libraryPanel"><span data-i18n="libraryTab">全部状态</span> <span class="tab-count">17</span></button>
           <button id="tabCompare" type="button" role="tab" aria-selected="false" aria-controls="comparePanel" data-i18n="compareTab">两套对比</button>
           <button id="tabPlayground" type="button" role="tab" aria-selected="false" aria-controls="playgroundPanel" data-i18n="playgroundTab">交互试用</button>
@@ -298,14 +360,45 @@
           <div class="stage trial-preview-stage" aria-hidden="true"><canvas id="trialCanvas"></canvas></div>
           <div class="trial-preview-copy">
             <strong id="trialRoleStatus" role="status"></strong>
-            <button id="trialAuto" class="button" type="button" aria-pressed="false" data-i18n="trialAuto">随控件自动切换</button>
+            <button id="trialAuto" class="button" type="button" aria-pressed="false"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 0 1 14-4l2 3m0-5v5h-5M20 14a8 8 0 0 1-14 4l-2-3m0 5v-5h5"/></svg><span id="trialAutoLabel" data-i18n="trialAuto">随控件自动切换</span></button>
           </div>
         </div>
         <div id="playgroundSamples" class="playground-grid">
-          <article class="playground-card text-demo"><div class="demo-heading"><span class="demo-number">01</span><h3 data-i18n="textDemoTitle">写下点什么</h3><span class="demo-role" data-role-label="IBeam">文本</span></div><label class="sr-only" for="demoText" data-i18n="demoTextLabel">输入试用文本</label><textarea id="demoText" placeholder="把指针移到这里，写下今天的灵感…" data-i18n-placeholder="demoTextPlaceholder" rows="4"></textarea><button id="demoLink" class="demo-link" type="button"><span data-i18n="demoLink">试试链接指针</span> <span aria-hidden="true">↗</span></button></article>
-          <article class="playground-card"><div class="demo-heading"><span class="demo-number">02</span><h3 data-i18n="responseDemoTitle">不同的回应</h3><span class="demo-role" data-i18n="disabledWaiting">禁用 / 等待</span></div><div class="response-demos"><div class="response-demo disabled-demo" data-cursor="No" aria-disabled="true"><span class="response-symbol" aria-hidden="true">⊘</span><strong data-i18n="disabledDemo">暂不可用</strong><small data-i18n="disabledHint">移入查看禁用状态</small></div><div class="response-demo waiting-demo" data-cursor="Wait"><span class="response-symbol" aria-hidden="true">◷</span><strong data-i18n="waitDemo">稍等片刻</strong><small data-i18n="waitHint">移入查看等待状态</small></div></div></article>
-          <article class="playground-card"><div class="demo-heading"><span class="demo-number">03</span><h3 data-i18n="dragDemoTitle">自由移动</h3><span class="demo-role" data-i18n="dragRole">拖动</span></div><div class="drag-room"><button id="dragTarget" class="drag-target" type="button" data-cursor="SizeAll" aria-label="拖动试用方块" data-i18n-aria-label="dragLabel"><span aria-hidden="true">✥</span> <span data-i18n="dragMe">拖动我</span></button><p data-i18n="dragHint">按住方块，在这片区域里移动。</p></div></article>
-          <article class="playground-card"><div class="demo-heading"><span class="demo-number">04</span><h3 data-i18n="resizeDemoTitle">调整一角</h3><span class="demo-role" data-i18n="resizeRole">缩放</span></div><div class="resize-room"><div class="resize-demo" data-cursor="SizeNWSE" tabindex="0" aria-label="从右下角拖动调整大小" data-i18n-aria-label="resizeLabel"><span aria-hidden="true">⤢</span><p data-i18n="resizeHint">拖动右下角</p></div></div></article>
+          <article class="playground-card text-demo">
+            <div class="demo-heading"><span class="demo-number">01</span><h3 data-i18n="textDemoTitle">写下点什么</h3><span class="demo-role" data-role-label="IBeam">文本</span></div>
+            <label class="sr-only" for="demoText" data-i18n="demoTextLabel">输入试用文本</label>
+            <textarea id="demoText" placeholder="把指针移到这里，写下今天的灵感…" data-i18n-placeholder="demoTextPlaceholder" rows="4"></textarea>
+            <button id="demoLink" class="demo-link" type="button"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5-2 2-2a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2"/></svg><span data-i18n="demoLink">试试链接指针</span></button>
+          </article>
+          <article class="playground-card">
+            <div class="demo-heading"><span class="demo-number">02</span><h3 data-i18n="responseDemoTitle">不同的回应</h3><span class="demo-role" data-i18n="disabledWaiting">禁用 / 等待</span></div>
+            <div class="response-demos">
+              <div class="response-demo disabled-demo" data-cursor="No" aria-disabled="true" tabindex="0">
+                <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>
+                <strong data-i18n="disabledDemo">暂不可用</strong>
+              </div>
+              <div class="response-demo waiting-demo" data-cursor="Wait" tabindex="0">
+                <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
+                <strong data-i18n="waitDemo">稍等片刻</strong>
+              </div>
+            </div>
+          </article>
+          <article class="playground-card">
+            <div class="demo-heading"><span class="demo-number">03</span><h3 data-i18n="dragDemoTitle">自由移动</h3><span class="demo-role" data-i18n="dragRole">拖动</span></div>
+            <div class="drag-room">
+              <button id="dragTarget" class="drag-target" type="button" data-cursor="SizeAll" aria-label="拖动试用方块" data-i18n-aria-label="dragLabel"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M8 6l4-4 4 4M8 18l4 4 4-4M6 8l-4 4 4 4M18 8l4 4-4 4"/></svg><span data-i18n="dragMe">拖动我</span></button>
+              <p data-i18n="dragHint">按住方块，在这片区域里移动。</p>
+            </div>
+          </article>
+          <article class="playground-card">
+            <div class="demo-heading"><span class="demo-number">04</span><h3 data-i18n="resizeDemoTitle">调整一角</h3><span class="demo-role" data-i18n="resizeRole">缩放</span></div>
+            <div class="resize-room">
+              <div class="resize-demo" data-cursor="SizeNWSE" tabindex="0" aria-label="从右下角拖动调整大小" data-i18n-aria-label="resizeLabel">
+                <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M4 11V4h7m2 16h7v-7"/></svg>
+                <p data-i18n="resizeHint">拖动右下角</p>
+              </div>
+            </div>
+          </article>
           <article class="playground-card precision-card"><div class="demo-heading"><span class="demo-number">05</span><h3 data-i18n="precisionDemoTitle">准确落点</h3><span class="demo-role" data-role-label="Crosshair">精确选择</span></div><button id="precisionBoard" class="precision-board" type="button" data-cursor="Crosshair" aria-label="点击画布，标记光标的实际落点" data-i18n-aria-label="precisionLabel"><span class="precision-instruction" data-i18n="precisionHint">点击任意位置，看看实际落点</span><span id="precisionMarker" class="precision-marker" aria-hidden="true" hidden></span></button></article>
         </div>
         <section class="manual-trials" aria-labelledby="manualTitle"><div class="panel-heading"><div><h3 id="manualTitle" data-i18n="manualTitle">挑一个状态，单独试用</h3><p data-i18n="manualIntro">点击后锁定指针；勾选“自动状态”可恢复随控件切换。</p></div></div><div id="roleTrials" class="role-trials"></div></section>
